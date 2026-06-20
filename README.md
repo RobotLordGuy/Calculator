@@ -1,3 +1,3 @@
 # Calculator
-A simple calculator
+A simple calculator.
 AI assisted in the polishing of the final visual components
