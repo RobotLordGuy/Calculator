@@ -1,0 +1,94 @@
+/* Center the calculator on the screen and set a nice font */
+body {
+    background-color: #585A69;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Create the physical "body" of the calculator */
+.calculator-container {
+    background-color: #2c2e3b;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: max-content; /* Hugs the contents tightly */
+}
+
+/* The screen / display area */
+.answer-container {
+    background-color: #1e1f29;
+    height: 80px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* Numbers enter from the right */
+    padding: 0 25px;
+    box-shadow: inset 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.answer-text {
+    margin: 0;
+    font-size: 45px;
+    font-weight: 300;
+    color: #ffffff;
+}
+
+/* The grid holding the numbers */
+.buttons-container {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 15px;
+}
+
+/* Base style for all standard buttons */
+.calc-button {
+    height: 80px;
+    border-radius: 20px;
+    border: none;
+    background-color: #3f4254;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0px 5px 0px #2a2c38;
+    transition: all 0.1s ease-in-out;
+}
+
+/* Highlight the math operators */
+.operator {
+    background-color: #ff9500;
+    box-shadow: 0px 5px 0px #cc7700;
+}
+
+/* Highlight the equals button differently */
+.equals {
+    background-color: #34c759;
+    box-shadow: 0px 5px 0px #28a745;
+}
+
+/* The clear button spanning the bottom */
+.button-clear {
+    height: 60px;
+    border-radius: 15px;
+    border: none;
+    background-color: #ff3b30;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0px 5px 0px #cc2e26;
+    transition: all 0.1s ease-in-out;
+    width: 100%; /* Spans the whole width of the container */
+}
+
+/* Add a satisfying "push" animation to all buttons */
+.calc-button:active, .button-clear:active {
+    transform: translateY(5px);
+    box-shadow: 0px 0px 0px transparent;
+}
